@@ -63,6 +63,10 @@
     }
 
     /*Header Properties*/
+    header {
+        border-radius: 12px;
+    }
+
     header nav ul { 
         display: flex;              /*Anordnung der Elemente in einer Reihe statt untereinander*/
         flex-wrap: wrap;            /*Elemente rutschen in eine neue Zeile wenn sie nicht nebeneinander passen*/
@@ -88,12 +92,32 @@
     }
 
     #mainNavigation a {
+        display: block;
+        padding: 0.5rem 0.75rem;
+        border-radius: 8px;
         color: #ffffff;
+        text-decoration: none;
+    }
+
+    #mainNavigation ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
     }
 
     #mainNavigation li {
         list-style: none;
-        margin-bottom: 0.5rem;
+        margin-bottom: 0.25rem;
+    }
+
+    #mainNavigation a:hover,
+    #mainNavigation a:focus-visible {
+        background-color: rgba(255, 255, 255, 0.12);
+    }   
+
+    #mainNavigation a[aria-current="page"] {
+        font-weight: bold;
+        background-color: rgba(255, 255, 255, 0.18);
     }
 
     /*Main Properties*/
@@ -159,6 +183,10 @@
     }
 
     /*Footer Properties*/
+    footer {
+        border-radius: 12px;
+    }
+    
     footer nav ul { 
         text-align: center; 
     }
