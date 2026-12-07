@@ -135,7 +135,6 @@
       event.target.reset();
     }
 
-    document.getElementById("tarea").addEventListener("submit", handleContactForm);
 
     const contactForm = document.getElementById("contactForm");
     if (contactForm) {

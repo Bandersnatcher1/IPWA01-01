@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="312" viewBox="0 0 1250 312" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Logo Zentralbüro für Planetare Abkühlung (ZfPA)</title>
+  <rect x="0" y="0" width="1250" height="312" rx="24" fill="#1F4D3A"/>
+  <circle cx="170" cy="156" r="100" fill="#2E8B57"/>
+  <circle cx="170" cy="156" r="100" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <ellipse cx="170" cy="156" rx="48" ry="100" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <line x1="70" y1="156" x2="270" y2="156" stroke="#ffffff" stroke-width="5"/>
+  <path d="M 90 100 Q 170 124 250 100" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <path d="M 90 212 Q 170 188 250 212" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <text x="330" y="150" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" fill="#ffffff">Zentralbüro für Planetare</text>
+  <text x="330" y="222" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" fill="#ffffff">Abkühlung (ZfPA)</text>
+  <text x="330" y="270" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#CDE8D8">Transparenz beim CO₂-Ausstoß</text>
+</svg>

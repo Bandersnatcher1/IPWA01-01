@@ -1,14 +1,15 @@
    #placeholder {
-    color: red;
+        color: red;
    }
+
    /*Color Properties*/
    :root {
-    --color-primary: #1F4D3A;
-    --color-accent: #2E8B57;
-    --color-background: #F2F9F8;
-    --color-text: #1F2A24;
-    --color-table-head: #E3EFE8;
-    --color-error: #9B2226;
+        --color-primary: #1F4D3A;
+        --color-accent: #2E8B57;
+        --color-background: #F2F9F8;
+        --color-text: #1F2A24;
+        --color-table-head: #E3EFE8;
+        --color-error: #9B2226;
    }
 
    body {
@@ -55,9 +56,10 @@
 
     /*Logo Properties*/
     #logo {
-        display: block;     /*Logo steht auf eigener Zeile*/
-        max-width: 100%;    /*Logo höchstens so breit wie sein Container und bleibt bei Smartphone-Ansicht innerhalb des Rands*/
-        height: auto;       /*Berechnet die Höhe des Bilds aus dem ursprünglichen Seitenverhältnis*/
+        display: block;         /*Logo steht auf eigener Zeile*/
+        max-width: 100%;        /*Logo höchstens so breit wie sein Container und bleibt bei Smartphone-Ansicht innerhalb des Rands*/
+        height: auto;           /*Berechnet die Höhe des Bilds aus dem ursprünglichen Seitenverhältnis*/
+        margin-bottom: 0.75rem; /*Abstand zur Headerzeile*/
     }
 
     /*Header Properties*/
@@ -65,6 +67,7 @@
         display: flex;              /*Anordnung der Elemente in einer Reihe statt untereinander*/
         flex-wrap: wrap;            /*Elemente rutschen in eine neue Zeile wenn sie nicht nebeneinander passen*/
         justify-content: flex-end;  /*Ausrichtung der Elemente nach rechts*/
+        align-items: center;        /* zentriert die Elemente vertikal */
         gap: 0.5rem;                /*Erzeugt einen Abstand zwischen den Elementen*/
         list-style: none;           /*Entfernt Aufzählungszeichen vor dem Elementen*/
         padding: 0;                 /*Entfernt den linksbündigen Einzug*/
@@ -79,7 +82,18 @@
 
     /*Navigation Properties*/
     #mainNavigation {
-        position: sticky; top: 0;
+        background-color: #1F4D3A;
+        border-radius: 12px;
+        padding: 1rem 1.25rem;
+    }
+
+    #mainNavigation a {
+        color: #ffffff;
+    }
+
+    #mainNavigation li {
+        list-style: none;
+        margin-bottom: 0.5rem;
     }
 
     /*Main Properties*/
@@ -167,8 +181,30 @@
         white-space: pre-line; 
     }
 
-    /*Responsiveness*/
-    @media screen and (max-width: 767px) {              /*Momentan nur für Smartphone & Desktop*/
+    /*Responsiveness
+    @media screen and (max-width: 767px) {              
         main { display: block; }
         main > section, main div#content { width: 100%; }
+    }*/
+
+    /* Basis (Smartphone): alles untereinander*/
+        main { display: block; }
+        main > section,
+        main div#content { width: 100%; }
+
+    /* Tablet ab 768px: Navigation und Inhalt nebeneinander*/
+    @media (min-width: 768px) {
+        main { display: flex; }
+        main > section { width: 30%; }
+        main div#content { width: 70%; padding-left: 1.5rem; }
     }
+
+    /* Desktop ab 1024px: Navigation bleibt beim Scrollen sichtbar*/
+    @media (min-width: 1024px) {
+        main > section {
+            position: sticky;
+            top: 0;
+            align-self: flex-start;
+        }
+    }
+
