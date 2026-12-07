@@ -84,6 +84,11 @@
         font-size: 125%; 
     }
 
+    header nav a {
+        color: #ffffff;
+        text-decoration: none;
+    }
+
     /*Navigation Properties*/
     #mainNavigation {
         background-color: #1F4D3A;
@@ -186,7 +191,7 @@
     footer {
         border-radius: 12px;
     }
-    
+
     footer nav ul { 
         text-align: center; 
     }
