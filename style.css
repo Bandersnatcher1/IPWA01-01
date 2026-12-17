@@ -5,7 +5,7 @@
    /*Color Properties*/
    :root {
         --color-primary: #1F4D3A;
-        --color-accent: #2E8B57;
+        --color-accent: #2A7A4B;
         --color-background: #F2F9F8;
         --color-text: #1F2A24;
         --color-table-head: #E3EFE8;
@@ -214,22 +214,39 @@
         white-space: pre-line; 
     }
 
-    /*Responsiveness
-    @media screen and (max-width: 767px) {              
-        main { display: block; }
-        main > section, main div#content { width: 100%; }
-    }*/
+    /*Responsiveness*/
+
+
 
     /* Basis (Smartphone): alles untereinander*/
+    @media (max-width: 767px) {
+        header .icon-link .label {
+            position: absolute;                     /*Nimmt die Icon-Elemente (Facebook, Instagram, Kontakt) raus*/
+            width: 1px;                             /*Verkleinert die Fläche damit sie nicht mehr sichtbar ist*/
+            height: 1px;
+            overflow: hidden;                       /*Schneidet alles ab was über diese Fläche hinausgeht*/
+            clip: rect(0 0 0 0);                    /*Schneidet die sichtbare Fläche auf 0 Pixel zu*/
+            white-space: nowrap;                    /*Verhindert, dass der Text in mehrere Zeilen umbricht*/
+        }
+    
+        header .icon-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
         main { display: block; }
         main > section,
         main div#content { width: 100%; }
+        #searchItem { text-align: left; }
+    }
 
     /* Tablet ab 768px: Navigation und Inhalt nebeneinander*/
     @media (min-width: 768px) {
         main { display: flex; }
         main > section { width: 30%; }
         main div#content { width: 70%; padding-left: 1.5rem; }
+        #searchItem { margin-right: auto; }
     }
 
     /* Desktop ab 1024px: Navigation bleibt beim Scrollen sichtbar*/
@@ -239,5 +256,6 @@
             top: 0;
             align-self: flex-start;
         }
+        #searchItem { margin-right: auto; }
     }
 
